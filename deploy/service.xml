@@ -1,0 +1,19 @@
+<service>
+  <id>RLALeadPoller</id>
+  <name>RLA Lead Poller</name>
+  <description>Reads leads from SmartAdvocate every 60 seconds. Read-only.</description>
+  <executable>{{PYTHON}}</executable>
+  <arguments>-B poller.py</arguments>
+  <workingdirectory>{{DIR}}</workingdirectory>
+  <startmode>Automatic</startmode>
+  <depend>Tcpip</depend>
+  <stoptimeout>30 sec</stoptimeout>
+  <onfailure action="restart" delay="1 min"/>
+  <onfailure action="restart" delay="5 min"/>
+  <resetfailure>1 hour</resetfailure>
+  <logpath>{{DIR}}\logs</logpath>
+  <log mode="roll-by-size">
+    <sizeThreshold>10240</sizeThreshold>
+    <keepFiles>8</keepFiles>
+  </log>
+</service>

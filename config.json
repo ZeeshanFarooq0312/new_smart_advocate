@@ -1,0 +1,91 @@
+{
+  "poll_seconds": 60,
+  "overlap_minutes": 3,
+  "first_run_minutes": 60,
+  "reconcile_hours": 24,
+  "delete_left_after_days": 30,
+  "login_retry_minutes": [
+    15,
+    60
+  ],
+  "quota_retry_hours": 6,
+  "max_case_lookups_per_poll": 40,
+  "lead_statuses": {
+    "37": "Presign - Send Retainer",
+    "45": "Presign - Intake Sent",
+    "61": "Presign - Sending Records",
+    "624": "Presign - Call Back Requested",
+    "625": "Presign - Not Able To Contact",
+    "675": "Presign - Need Signed Retainer",
+    "761": "Presign - Appt Scheduled",
+    "762": "Presign - Sign Up Scheduled - Investigator",
+    "870": "Presign - Need Additional Info",
+    "1061": "Presign - eSign Sent",
+    "1332": "Presign - Contact Prospect",
+    "1333": "Presign - Need CAPRI Autho",
+    "1380": "Presign - Not scheduled for Sign Up",
+    "1316": "SS - Presign - Intake Sent",
+    "1802": "WC- Client Intake Presign",
+    "1065": "VA Appeals Intake - Need Intake II",
+    "1072": "VA Appeals Intake - Contact Prospect",
+    "1078": "VA Appeals Intake - Need Signed Retainer",
+    "1088": "VA Appeals Intake - Intake Analysis",
+    "1515": "VA Appeals Intake - Contacting Prospect",
+    "1520": "VA Appeals Intake - Need Signed CAPRI Autho",
+    "1605": "VA Appeals Intake - Need Intake Materials (VBMS/CAPRI)",
+    "1080": "VA Initial Claim Intake - Contact Prospect",
+    "1081": "VA Initial Claim Intake - Sent to KAC for Review",
+    "1086": "VA Initial Claim Intake - Need Signed Retainer",
+    "1514": "VA Initial Claim Intake - Contacting Prospect"
+  },
+  "blocked_dialer_statuses": [
+    "Do not Dial",
+    "DD - Dialer Status Remove",
+    "Finalized",
+    "Call Is Exhausted",
+    "In the Dialer"
+  ],
+  "line_of_business": {
+    "Social Security": "Social Security Disability",
+    "VA Disability": "Veterans Disability",
+    "Auto Accident": "Personal Injury",
+    "Dog Bite": "Personal Injury",
+    "Premise": "Personal Injury",
+    "Workers Compensation-MA": "Workers Compensation",
+    "Workers Compensation-RI": "Workers Compensation",
+    "Mass Torts": "Mass Tort"
+  },
+  "allowed_contact_types": [
+    {
+      "category": 1,
+      "type": "General"
+    },
+    {
+      "category": 1,
+      "type": ""
+    }
+  ],
+  "blocked_contact_subcategories": {
+    "3": "Infant",
+    "4": "Deceased",
+    "5": "Incompetent"
+  },
+  "allowed_phone_types": [
+    "Cell",
+    "Cell Phone",
+    "Home Primary Phone",
+    "Originating Phone",
+    "Caller ID Number - DO NOT LEAVE BLANK"
+  ],
+  "allow_primary_phone_without_type": true,
+  "max_other_cases_per_number": 5,
+  "other_case_blocks": {
+    "open": [
+      "Do not Dial",
+      "In the Dialer"
+    ],
+    "closed": [
+      "Do not Dial"
+    ]
+  }
+}

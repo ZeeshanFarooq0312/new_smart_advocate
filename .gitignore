@@ -1,0 +1,12 @@
+# Secrets and real client data: never commit
+.env
+data/
+logs/
+*.db
+# Client documents
+*.docx
+*.pdf
+# Build files
+__pycache__/
+*.exe
+*.zip
